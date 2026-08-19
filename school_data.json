@@ -1,0 +1,33 @@
+{
+    "students": [
+        {
+            "name": "Ahsan",
+            "age": 21,
+            "roll_no": "26",
+            "grades": {
+                "PF": 85.0,
+                "OOP": 80.0
+            }
+        },
+        {
+            "name": "Ali",
+            "age": 22,
+            "roll_no": "57",
+            "grades": {}
+        },
+        {
+            "name": "Ans",
+            "age": 22,
+            "roll_no": "08",
+            "grades": {}
+        }
+    ],
+    "teachers": [
+        {
+            "name": "Fayyez Afzaal",
+            "age": 25,
+            "emp_id": "1",
+            "subject": "PF"
+        }
+    ]
+}
